@@ -1,0 +1,10 @@
+{
+  "name": "sanju AI",
+  "description": "A sassy, witty, and flirty voice AI assistant powered by Gemini Live.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "voice_interaction"
+  ]
+}
